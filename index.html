@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تجربتي الأولى على GitHub</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background-color: #1e1e1e;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            width: 300px;
+            border: 1px solid #333;
+        }
+        h1 {
+            font-size: 1.5rem;
+            margin-top: 0;
+            color: #ffffff;
+        }
+        .count {
+            font-size: 4rem;
+            font-weight: bold;
+            margin: 1rem 0;
+            color: #4ade80;
+        }
+        .buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+        button:hover {
+            opacity: 0.85;
+        }
+        .btn-add {
+            background-color: #2563eb;
+            color: white;
+        }
+        .btn-reset {
+            background-color: #3f3f46;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>عداد التجربة</h1>
+        <div class="count" id="counter">0</div>
+        <div class="buttons">
+            <button class="btn-add" onclick="increase()">زيادة +1</button>
+            <button class="btn-reset" onclick="reset()">تصفير</button>
+        </div>
+    </div>
+
+    <script>
+        let count = 0;
+        const counterElement = document.getElementById('counter');
+
+        function increase() {
+            count++;
+            counterElement.textContent = count;
+        }
+
+        function reset() {
+            count = 0;
+            counterElement.textContent = count;
+        }
+    </script>
+
+</body>
+</html>
